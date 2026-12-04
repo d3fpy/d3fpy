@@ -1,4 +1,4 @@
-# Hello! 👋
+# ✦ Hello! 👋
 ### **I'm d3fpy** — a 14 y.o Python Backend-developer, reverse-engineer, and AI-assisted developer.
 ## Skills:
 <img src="https://skillicons.dev/icons?i=python,fastapi,html,css,bootstrap,docker,vercel,&theme=dark" alt="stack" />
