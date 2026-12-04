@@ -2,7 +2,7 @@
 ### **I'm d3fpy** — a 14 y.o Python Backend-developer, reverse-engineer, and AI-assisted developer.
 ## Skills:
 <img src="https://skillicons.dev/icons?i=python,fastapi,html,css,bootstrap,docker,vercel,&theme=dark" alt="stack" />
-<img src="https://skillicons.dev/icons?i=linux,debian,git,windows,cloudflare,figma,vscode&theme=dark" alt="stack" />
+<img src="https://skillicons.dev/icons?i=linux,debian,github,git,windows,cloudflare,figma,vscode&theme=dark" alt="stack" />
 
 <details>
   <summary><b>Stats:</b></summary>
