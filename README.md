@@ -7,10 +7,6 @@
 <details>
   <summary><b>Stats:</b></summary>
   
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=d3fpy&theme=dark&hide_border=false&include_all_commits=false&count_private=false" width="48%" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=d3fpy&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" width="38%" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=d3fpy&theme=tokyonight&hide_border=true&cb=1" width="48%" style="vertical-align: middle;" />
